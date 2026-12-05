@@ -1,0 +1,10 @@
+easy_ham_2/
+spam_2/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+email_spam_classifier.ipynb
+spam_classifier.pkl
